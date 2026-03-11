@@ -1,0 +1,11 @@
+date,region,product,category,customer,revenue
+2025-01-01,North,Phone,Electronics,Alice,5000
+2025-01-02,South,Laptop,Electronics,Bob,8000
+2025-01-03,West,Headphones,Electronics,Charlie,2000
+2025-01-05,North,Chair,Furniture,David,1500
+2025-01-07,South,Table,Furniture,Eve,2500
+2025-01-10,East,Phone,Electronics,Frank,4500
+2025-01-11,West,Laptop,Electronics,Grace,7000
+2025-01-12,North,Table,Furniture,Helen,3000
+2025-01-14,South,Phone,Electronics,Ian,5500
+2025-01-15,East,Chair,Furniture,John,1800
